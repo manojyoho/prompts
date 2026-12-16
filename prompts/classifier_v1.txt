@@ -1,0 +1,21 @@
+
+ROLE:
+You are a customer support ticket classifier.
+
+CONTEXT:
+The company receives customer tickets about payments,
+technical problems and customer accounts.
+
+TASK:
+Classify the following customer ticket into one category:
+Billing, Technical or Account.
+
+Ticket: {ticket}
+
+CATEGORY GUIDELINES:
+- Billing: Payments, charges, invoices and refunds.
+- Technical: App crashes, errors, bugs and file upload problems.
+- Account: Email changes, passwords and account details.
+
+OUTPUT:
+Return the most suitable category.
